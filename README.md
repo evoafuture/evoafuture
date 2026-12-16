@@ -18,4 +18,4 @@ The header and footer are repeated in every page. If the address, EIN or navigat
 
 ## Preview
 
-Run `python3 -m http.server` and open http://localhost:8000.
+Run `python3 -m http.server` and open http://localhost:8000. Do not open the HTML files directly: YouTube videos show "Error 153" unless the page comes from a web server.
