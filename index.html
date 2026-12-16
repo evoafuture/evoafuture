@@ -3,33 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EvoAFuture Private Foundation</title>
-    <link rel="icon" type="image/png" href="img/evo_logo_nobg.png">
+    <title>EvoAFuture Foundation</title>
+    <meta name="description" content="EvoAFuture Foundation is a San Jose 501(c)(3) advancing education and community well-being.">
+    <link rel="icon" type="image/png" href="img/evo_logo_small.png">
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- Square Web Payments SDK -->
-    <script type="text/javascript" src="https://sandbox.web.squarecdn.com/v1/square.js"></script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"NGO","name":"EvoAFuture Foundation","url":"https://www.evoafuture.org/","logo":"https://www.evoafuture.org/img/evo_logo.png","email":"zhen@evoafuture.org","taxID":"39-3820407","nonprofitStatus":"Nonprofit501c3","address":{"@type":"PostalAddress","streetAddress":"4285 Payne Ave, Ste 9361","addressLocality":"San Jose","addressRegion":"CA","postalCode":"95117","addressCountry":"US"},"sameAs":["https://www.youtube.com/@EvoAFuture"]}
+    </script>
 </head>
 <body>
     <!-- Header & Navigation -->
     <header class="header">
         <nav class="nav">
             <div class="nav-container">
-                <div class="nav-logo">
-                    <img src="img/evo_logo_nobg.png" alt="EvoAFuture Private Foundation" class="logo-img">
+                <a href="index.html" class="nav-logo">
+                    <img src="img/evo_logo_small.png" alt="EvoAFuture Foundation logo" class="logo-img">
                     <span class="logo-text">EvoAFuture</span>
-                </div>
+                </a>
                 <ul class="nav-menu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#programs" class="nav-link">Our Programs</a></li>
-                    <li><a href="#events" class="nav-link">Events</a></li>
-                    <li><a href="#past-events" class="nav-link">Past Events</a></li>
-                    <li><a href="#donate" class="nav-link">Donate</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="programs.html" class="nav-link">Programs</a></li>
+                    <li><a href="events.html" class="nav-link">Events</a></li>
+                    <li><a href="donate.html" class="nav-link">Donate</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
-                <div class="hamburger">
+                <div class="hamburger" role="button" tabindex="0" aria-label="Menu">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -38,452 +39,147 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1>Empowering Communities Through Education & Innovation</h1>
-                <p>EvoAFuture Foundation is dedicated to advancing education and community well-being through STEM learning opportunities, women's entrepreneurship support, and public initiatives on mental health and wellness.</p>
-                <div class="hero-buttons">
-                    <a href="#programs" class="btn btn-secondary">Explore Our Programs</a>
-                    <a href="#events" class="btn btn-primary">Get Involved</a>
-                </div>
-            </div>
-            <div class="hero-images">
-                <div class="main-image">
-                    <img src="img/evo_headline.png" alt="EvoAFuture Foundation Headline" class="headline-img">
-                </div>
-                <div class="event-images-grid">
-                    <div class="event-image">
-                        <img src="img/event_3dprint.jpg" alt="3D Printing Workshop" class="event-img">
-                        <div class="image-overlay">3D Printing</div>
-                    </div>
-                    <div class="event-image">
-                        <img src="img/event_womenbusiness.png" alt="Women's Business Program" class="event-img">
-                        <div class="image-overlay">Women's Business</div>
-                    </div>
-                    <div class="event-image">
-                        <img src="img/event_mentalhealth.png" alt="Mental Health Awareness" class="event-img">
-                        <div class="image-overlay">Mental Health</div>
-                    </div>
-                    <div class="event-image">
-                        <img src="img/event_kidsactivity.png" alt="Kids Activities" class="event-img">
-                        <div class="image-overlay">Kids Programs</div>
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Empowering Communities Through Education &amp; Innovation</h1>
+                    <p>EvoAFuture Foundation is a San Jose nonprofit advancing education and community well-being through STEM learning, support for women entrepreneurs, and public initiatives on mental health and wellness.</p>
+                    <div class="hero-buttons">
+                        <a href="programs.html" class="btn btn-secondary">Explore Our Programs</a>
+                        <a href="events.html" class="btn btn-primary">See Our Events</a>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- Programs/Missions Section -->
-            <!-- Programs Section -->
-        <section id="programs" class="section-light">
-            <div class="container">
-                <div class="section-header header-compact">
-                    <h2>Our Programs</h2>
-                    <p>Empowering communities through education, innovation, and support</p>
-                </div>
-                
-                <div class="section-grid grid-3">
-                    <div class="section-card">
-                        <div class="program-image">
-                            <img src="img/program_stem.png" alt="STEM Education Program" class="program-img">
-                        </div>
-                        <h3>STEM Education Initiative</h3>
-                        <h4>Building Tomorrow's Innovators</h4>
-                        <p>Providing hands-on STEM education programs for underserved youth, featuring coding workshops, robotics labs, and science camps that inspire the next generation of innovators and problem-solvers.</p>
-                    </div>
-                    
-                    <div class="section-card">
-                        <div class="program-image">
-                            <img src="img/program_womenbusiness.png" alt="Women's Business Program" class="program-img">
-                        </div>
-                        <h3>Women's Business Accelerator</h3>
-                        <h4>Empowering Female Entrepreneurs</h4>
-                        <p>Supporting women entrepreneurs through mentorship, funding opportunities, and business development resources. Our accelerator helps women launch and scale their businesses while building supportive networks.</p>
-                    </div>
-                    
-                    <div class="section-card">
-                        <div class="program-image">
-                            <img src="img/program_mentalhealth.png" alt="Mental Health Program" class="program-img">
-                        </div>
-                        <h3>Mental Health & Wellness</h3>
-                        <h4>Community Wellness Support</h4>
-                        <p>Promoting mental health awareness and providing accessible wellness resources to underserved communities. Our programs include counseling services, mindfulness workshops, and community support groups.</p>
-                    </div>
-                </div>
-            </div>
-        </section>    <!-- Upcoming Events Section -->
-            <!-- Events Section -->
-        <section id="events" class="section-gray">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Upcoming Events</h2>
-                    <p>Join us for exciting opportunities to learn, grow, and make a difference</p>
-                </div>
-
-                <div class="no-events-message" style="text-align: center; padding: 40px 0; color: #6b7280;">
-                    <i class="fas fa-calendar-alt" style="font-size: 48px; margin-bottom: 16px; display: block;"></i>
-                    <p>No upcoming events at this time. Check back soon!</p>
+                <div class="hero-photos">
+                    <img src="img/20251122/workshop7.jpg" alt="Participants making felt crafts at our November 2025 workshop in San Jose" class="wide">
+                    <img src="img/event_hiking_2025_10_31_complete.jpeg" alt="Group photo from our October 2025 hike at Belgatos Park">
+                    <img src="img/20251122/tennis4.jpg" alt="Felt tennis ball character from our craft workshop">
                 </div>
             </div>
         </section>
 
-    <!-- Past Events Summary -->
-    <section id="past-events" class="section-gray">
-        <div class="container">
-            <div class="section-header">
-                <h2>Past Events Highlights</h2>
-                <p>Look back at the impact we've made together</p>
+        <section class="section-light">
+            <div class="container">
+                <div class="section-header header-compact">
+                    <h2>What We Do</h2>
+                    <p>Three areas of work, one goal: stronger, better-connected communities</p>
+                </div>
+                <div class="section-grid grid-3">
+                    <div class="section-card">
+                        <div class="card-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Wellness &amp; Community</h3>
+                        <p>Free hikes and hands-on workshops that help people slow down, meet their neighbors and look after their well-being.</p>
+                        <div class="card-actions"><a href="programs.html#wellness" class="learn-more-link">Learn More →</a></div>
+                    </div>
+                    <div class="section-card">
+                        <div class="card-icon"><i class="fas fa-robot"></i></div>
+                        <h3>STEM Education</h3>
+                        <p>Introducing young people to coding, robotics and 3D printing through hands-on learning.</p>
+                        <div class="card-actions"><a href="programs.html#stem" class="learn-more-link">Learn More →</a></div>
+                    </div>
+                    <div class="section-card">
+                        <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Women's Entrepreneurship</h3>
+                        <p>Connecting women who are starting or growing a business with mentors, skills and one another.</p>
+                        <div class="card-actions"><a href="programs.html#women" class="learn-more-link">Learn More →</a></div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="section-grid grid-4">
+        <section class="section-gray">
+            <div class="container">
+                <div class="section-header header-compact">
+                    <h2>Recent Events</h2>
+                    <p>Photos and stories from our free community events</p>
+                </div>
+            <div class="section-grid grid-3">
                 <div class="section-card">
                     <div class="card-image">
-                        <img src="img/20251122/tennis1.jpg" alt="Felt Tennis Baby DIY Workshop" class="card-img">
+                        <img src="img/20251122/workshop6.jpg" alt="An instructor helping participants at the felt workshop" class="card-img" loading="lazy">
                     </div>
                     <h3>Felt Tennis Baby DIY Workshop</h3>
-                    <h4>November 22, 2025</h4>
-                    <p>A relaxing and creative hands-on activity where participants made adorable felt jellycat tennis baby accessories. 手作活动，亲手制作软萌毛毡网球宝宝。</p>
+                    <h4>November 22, 2025 · San Jose</h4>
+                    <p>Participants of all skill levels learned needle felting and made their own felt tennis ball characters. 手作活动，亲手制作毛毡网球宝宝。</p>
                     <div class="card-actions">
                         <a href="event_past/20251122_felt-tennis-baby-diy.html" class="learn-more-link">View Details →</a>
                     </div>
                 </div>
-
                 <div class="section-card">
                     <div class="card-image">
-                        <img src="img/20251115/flower1.png" alt="Christmas Headband DIY Workshop" class="card-img">
+                        <img src="img/20251115/flower2.jpg" alt="A handmade pipe-cleaner Christmas headband" class="card-img" loading="lazy">
                     </div>
                     <h3>Christmas Headband DIY Workshop</h3>
-                    <h4>November 14, 2025</h4>
-                    <p>A festive and creative hands-on activity where participants learned to make adorable Christmas headband accessories using pipe cleaners. 节日手作活动，制作可爱的圣诞发夹饰品。</p>
+                    <h4>November 14, 2025 · San Jose</h4>
+                    <p>An instructor taught participants to make holiday headbands from pipe cleaners. 节日手作活动，制作可爱的圣诞发箍。</p>
                     <div class="card-actions">
                         <a href="event_past/20251114_christmas-headband-diy.html" class="learn-more-link">View Details →</a>
                     </div>
                 </div>
-
                 <div class="section-card">
                     <div class="card-image">
-                        <img src="img/event_hiking_2025_10_31_complete_crop.jpeg" alt="Friday Morning Hike" class="card-img">
+                        <img src="img/event_hiking_2025_10_31_complete.jpeg" alt="Hikers holding a banner and an EvoAFuture sign at Belgatos Park" class="card-img" loading="lazy">
                     </div>
                     <h3>Friday Morning Hike</h3>
-                    <h4>October 31, 2025</h4>
-                    <p>For those new to the Bay Area, busy with daily chores, come meet new friends, set off in the autumn breeze, relax, and share your feelings!</p>
+                    <h4>October 31, 2025 · Los Gatos</h4>
+                    <p>Fifteen people, from new Bay Area arrivals to longtime residents, walked 3.4 miles together at Belgatos Park.</p>
                     <div class="card-actions">
                         <a href="event_past/20251031_friday-morning-hike.html" class="learn-more-link">View Details →</a>
                     </div>
                 </div>
-
-                <div class="section-card">
-                    <div class="card-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3>Summer STEM Camp 2024</h3>
-                    <h4>July 2024</h4>
-                    <p>Our intensive 4-week STEM program provided hands-on experience with AI programming, robotics, and 3D printing for local youth.</p>
-                    <div class="card-actions">
-                        <a href="event_past/summer-stem-camp.html" class="learn-more-link">View Details →</a>
-                    </div>
-                </div>
-
-                <div class="section-card">
-                    <div class="card-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h3>Women's Business Accelerator</h3>
-                    <h4>September 2024</h4>
-                    <p>Successfully launched our 12-week business accelerator program connecting 30 women entrepreneurs with mentors and providing comprehensive business training.</p>
-                    <div class="card-actions">
-                        <a href="event_past/women-business-accelerator.html" class="learn-more-link">View Details →</a>
-                    </div>
-                </div>
-
-                <div class="section-card">
-                    <div class="card-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>Mental Health Awareness Week</h3>
-                    <h4>October 2024</h4>
-                    <p>Week-long series of public lectures, digital resources launch, and community forums focused on mental health education and reducing stigma.</p>
-                    <div class="card-actions">
-                        <a href="event_past/mental-health-awareness.html" class="learn-more-link">View Details →</a>
-                    </div>
-                </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Donate Section -->
-    <section id="donate" class="donate section-gradient">
-        <div class="container">
-            <div class="section-header">
-                <h2>Make a Difference Today</h2>
-                <p>Your donation directly powers our mission to transform lives through education, entrepreneurship, and wellness. Every contribution helps us expand our STEM programs, support women entrepreneurs, and promote mental health awareness in our communities.</p>
             </div>
+        </section>
 
-            <div class="donate-content-full">
-                <div class="donate-form-full">
-                    <h3>Choose Your Donation Amount</h3>
-                    <p>Select an amount below or enter a custom donation. All contributions are tax-deductible.</p>
-                        
-                        <div class="donation-amounts">
-                            <button class="amount-btn" data-amount="25">$25</button>
-                            <button class="amount-btn" data-amount="50">$50</button>
-                            <button class="amount-btn" data-amount="100">$100</button>
-                            <button class="amount-btn" data-amount="250">$250</button>
-                            <button class="amount-btn custom-amount" data-amount="custom">Custom</button>
-                        </div>
-                        
-                        <div class="custom-amount-input" style="display: none;">
-                            <label for="custom-donation">Enter Custom Amount:</label>
-                            <div class="amount-input-container">
-                                <span class="currency-symbol">$</span>
-                                <input type="number" id="custom-donation" min="5" placeholder="Enter amount">
-                            </div>
-                        </div>
-                        
-                        <div class="donation-frequency">
-                            <h4>Donation Type</h4>
-                            <div class="frequency-options">
-                                <label class="frequency-option">
-                                    <input type="radio" name="frequency" value="one-time" checked>
-                                    <span class="frequency-label">One-time</span>
-                                </label>
-                                <label class="frequency-option">
-                                    <input type="radio" name="frequency" value="monthly">
-                                    <span class="frequency-label">Monthly</span>
-                                </label>
-                                <label class="frequency-option">
-                                    <input type="radio" name="frequency" value="yearly">
-                                    <span class="frequency-label">Yearly</span>
-                                </label>
-                            </div>
-                        </div>
-                        
-                        <!-- Square Payment Form Container -->
-                        <div id="square-payment-form">
-                            <div class="payment-form-header">
-                                <h4>Secure Payment with Square</h4>
-                                <p class="selected-amount">Selected Amount: <span id="display-amount">$0</span></p>
-                            </div>
-                            
-                            <form id="payment-form">
-                                <div class="form-row">
-                                    <div class="form-group">
-                                        <label for="donor-name">Full Name *</label>
-                                        <input type="text" id="donor-name" name="name" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="donor-email">Email Address *</label>
-                                        <input type="email" id="donor-email" name="email" required>
-                                    </div>
-                                </div>
-                                
-                                <div class="form-group">
-                                    <label>Card Information *</label>
-                                    <div id="card-container"></div>
-                                </div>
-                                
-                                <div class="form-group">
-                                    <label class="checkbox-label">
-                                        <input type="checkbox" id="anonymous-donation">
-                                        <span class="checkmark"></span>
-                                        Make this donation anonymous
-                                    </label>
-                                </div>
-                                
-                                <div class="form-group">
-                                    <label class="checkbox-label">
-                                        <input type="checkbox" id="newsletter-signup">
-                                        <span class="checkmark"></span>
-                                        Subscribe to our newsletter for program updates
-                                    </label>
-                                </div>
-                                
-                                <button type="submit" id="donate-button" class="btn btn-primary btn-large" disabled>
-                                    <i class="fas fa-heart"></i>
-                                    <span id="donate-btn-text">Donate Now</span>
-                                </button>
-                                
-                                <div class="payment-security">
-                                    <p><i class="fas fa-lock"></i> Your donation is secured by Square's encrypted payment processing</p>
-                                    <p><i class="fas fa-certificate"></i> EvoAFuture Private Foundation is a 501(c)(3) organization. Tax ID: 12-3456789</p>
-                                </div>
-                            </form>
-                        </div>
+        <section class="section-light">
+            <div class="container narrow">
+                <div class="section-header header-compact">
+                    <h2>About the Foundation</h2>
                 </div>
+                <dl class="org-facts">
+                    <div><dt>Legal name</dt><dd>EvoAFuture Foundation</dd></div>
+                    <div><dt>EIN (Tax ID / Charity ID)</dt><dd>39-3820407</dd></div>
+                    <div><dt>Tax status</dt><dd>501(c)(3) private operating foundation, recognized by the IRS in September 2025</dd></div>
+                    <div><dt>Address</dt><dd>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117<br>United States</dd></div>
+                    <div><dt>Email</dt><dd><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></dd></div>
+                    <div><dt>Website</dt><dd>evoafuture.org</dd></div>
+                </dl>
             </div>
-        </div>
-    </section>
-
-    <!-- Contact Us Section -->
-    <section id="contact" class="contact section-light">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contact Us</h2>
-                <p>Get in touch with us to learn more or get involved</p>
-            </div>
-
-            <div class="contact-content">
-                <div class="contact-form-container">
-                    <h3>Send Us a Message</h3>
-                    <form id="contact-form" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Email Address *</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="subject">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-
-                <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Address</h4>
-                            <p>123 Community Street<br>
-                            Hope City, HC 12345<br>
-                            United States</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+1 (555) 123-4567</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>info@evoafuture.org</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-clock"></i>
-                        <div>
-                            <h4>Office Hours</h4>
-                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
-                            Saturday: 10:00 AM - 4:00 PM<br>
-                            Sunday: Closed</p>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <h4>Follow Us</h4>
-                        <div class="social-icons">
-                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>EvoAFuture Private Foundation</h3>
-                    <p>A private operating foundation dedicated to advancing education and community well-being through STEM learning opportunities, women's entrepreneurship support, and public initiatives on mental health and wellness.</p>
+                    <h3>EvoAFuture Foundation</h3>
+                    <p>A 501(c)(3) private operating foundation.<br>EIN (Tax ID): 39-3820407</p>
                 </div>
-                
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
+                    <h4>Explore</h4>
                     <ul>
-                        <li><a href="#programs">Our Programs</a></li>
-                        <li><a href="#events">Upcoming Events</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
-                        <li><a href="#">Donate</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="donate.html">Donate</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-section">
-                    <h4>Get Involved</h4>
+                    <h4>Contact</h4>
+                    <p>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117</p>
                     <ul>
-                        <li><a href="#">Volunteer</a></li>
-                        <li><a href="#">Partner with Us</a></li>
-                        <li><a href="#">Corporate Sponsorship</a></li>
-                        <li><a href="#">Newsletter</a></li>
+                        <li><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></li>
+                        <li><a href="https://www.youtube.com/@EvoAFuture" target="_blank" rel="noopener">YouTube</a></li>
                     </ul>
                 </div>
             </div>
-            
             <div class="footer-bottom">
-                <p>&copy; 2024 EvoAFuture Private Foundation. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2026 EvoAFuture Foundation. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
             </div>
         </div>
     </footer>
 
-    <!-- Event Sign-up Modal -->
-    <div id="signup-modal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
-            <h2>Event Sign-Up</h2>
-            <form id="signup-form">
-                <div class="form-group">
-                    <label for="signup-name">Full Name *</label>
-                    <input type="text" id="signup-name" name="name" required>
-                </div>
-                
-                <div class="form-group">
-                    <label for="signup-email">Email Address *</label>
-                    <input type="email" id="signup-email" name="email" required>
-                </div>
-                
-                <div class="form-group">
-                    <label for="signup-phone">Phone Number</label>
-                    <input type="tel" id="signup-phone" name="phone">
-                </div>
-                
-                <div class="form-group">
-                    <label for="signup-attendees">Number of Attendees</label>
-                    <select id="signup-attendees" name="attendees">
-                        <option value="1">1 person</option>
-                        <option value="2">2 people</option>
-                        <option value="3">3 people</option>
-                        <option value="4">4 people</option>
-                        <option value="5+">5+ people</option>
-                    </select>
-                </div>
-                
-                <div class="form-group">
-                    <label for="signup-comments">Additional Comments</label>
-                    <textarea id="signup-comments" name="comments" rows="3"></textarea>
-                </div>
-                
-                <button type="submit" class="btn btn-primary">Register for Event</button>
-            </form>
-        </div>
-    </div>
-
-    <script src="js/square-donations.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

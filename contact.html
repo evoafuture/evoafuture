@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - EvoAFuture Foundation</title>
+    <meta name="description" content="Address, email and contact form for EvoAFuture Foundation.">
+    <link rel="icon" type="image/png" href="img/evo_logo_small.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">
+                    <img src="img/evo_logo_small.png" alt="EvoAFuture Foundation logo" class="logo-img">
+                    <span class="logo-text">EvoAFuture</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="programs.html" class="nav-link">Programs</a></li>
+                    <li><a href="events.html" class="nav-link">Events</a></li>
+                    <li><a href="donate.html" class="nav-link">Donate</a></li>
+                    <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+                </ul>
+                <div class="hamburger" role="button" tabindex="0" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Questions, ideas or an offer to help: we would like to hear from you</p>
+            </div>
+        </section>
+
+        <section class="contact section-light">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <form id="contact-form" class="contact-form" action="mailto:zhen@evoafuture.org" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Open in Email App</button>
+                            <p class="note">This opens a message to us in your email app, ready to send. You can also write to zhen@evoafuture.org directly.</p>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div><h4>Address</h4><p>EvoAFuture Foundation<br>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117<br>United States</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div><h4>Email</h4><p><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></p></div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-id-card"></i>
+                            <div><h4>EIN (Tax ID)</h4><p>39-3820407</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-youtube"></i>
+                            <div><h4>YouTube</h4><p><a href="https://www.youtube.com/@EvoAFuture" target="_blank" rel="noopener">@EvoAFuture</a></p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EvoAFuture Foundation</h3>
+                    <p>A 501(c)(3) private operating foundation.<br>EIN (Tax ID): 39-3820407</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117</p>
+                    <ul>
+                        <li><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></li>
+                        <li><a href="https://www.youtube.com/@EvoAFuture" target="_blank" rel="noopener">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EvoAFuture Foundation. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

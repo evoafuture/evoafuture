@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Friday Morning Hike - EvoAFuture Private Foundation</title>
-    <link rel="icon" type="image/png" href="../img/evo_logo_nobg.png">
+    <title>Friday Morning Hike - EvoAFuture Foundation</title>
+    <link rel="icon" type="image/png" href="../img/evo_logo_small.png">
     <link rel="stylesheet" href="../css/styles.css">
     <style>
         /* Custom styles for this page to show full images */
@@ -53,18 +53,19 @@
     <header class="header">
         <nav class="nav">
             <div class="nav-container">
-                <div class="nav-logo">
-                    <img src="../img/evo_logo_nobg.png" alt="EvoAFuture Private Foundation" class="logo-img">
-                    <span class="logo-text"><a href="../index.html" style="color: #2563eb; text-decoration: none;">EvoAFuture</a></span>
-                </div>
+                <a href="../index.html" class="nav-logo">
+                    <img src="../img/evo_logo_small.png" alt="EvoAFuture Foundation logo" class="logo-img">
+                    <span class="logo-text">EvoAFuture</span>
+                </a>
                 <ul class="nav-menu">
-                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
-                    <li><a href="../index.html#programs" class="nav-link">Our Programs</a></li>
-                    <li><a href="../index.html#events" class="nav-link">Events</a></li>
-                    <li><a href="../index.html#past-events" class="nav-link">Past Events</a></li>
-                    <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../about.html" class="nav-link">About</a></li>
+                    <li><a href="../programs.html" class="nav-link">Programs</a></li>
+                    <li><a href="../events.html" class="nav-link" aria-current="page">Events</a></li>
+                    <li><a href="../donate.html" class="nav-link">Donate</a></li>
+                    <li><a href="../contact.html" class="nav-link">Contact</a></li>
                 </ul>
-                <div class="hamburger">
+                <div class="hamburger" role="button" tabindex="0" aria-label="Menu">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -87,22 +88,9 @@
                     <div class="carousel-container">
                         <div class="carousel-track">
                             <div class="carousel-slide active">
-                                <img src="../img/event_hiking_2025_10_31_complete.jpeg" alt="Belgatos Park Trail" class="event-featured-img">
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="../img/event_hiking_2025_10_31_crop.png" alt="Friday Morning Hike Group" class="event-featured-img">
+                                <img src="../img/event_hiking_2025_10_31_complete.jpeg" alt="Hikers with a banner and an EvoAFuture sign at Belgatos Park" class="event-featured-img">
                             </div>
                         </div>
-                        <button class="carousel-btn prev" onclick="moveCarousel(-1)">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <button class="carousel-btn next" onclick="moveCarousel(1)">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                    <div class="carousel-indicators">
-                        <span class="indicator active" onclick="currentSlide(1)"></span>
-                        <span class="indicator" onclick="currentSlide(2)"></span>
                     </div>
                 </div>
 
@@ -122,15 +110,7 @@
                         </ul>
 
                         <h3>Impact & Community Building</h3>
-                        <p>This event successfully brought together 15 wonderful individuals, creating an inclusive space where newcomers felt welcomed and established residents discovered fresh perspectives. The relaxed atmosphere encouraged authentic conversations, leading to several lasting friendships and even a informal hiking group that continues to meet monthly.</p>
-
-                        <!-- <h3>Participant Reflections</h3>
-                        <blockquote>
-                            "As someone who just moved to the Bay Area for work, I was feeling quite isolated. This hike not only gave me a chance to explore the beautiful local nature but also helped me meet genuine, kind people. I'm so grateful!" - Emily, New Resident
-                        </blockquote>
-                        <blockquote>
-                            "I've lived here for years but was stuck in my routine. This morning reminded me of the beauty around us and introduced me to neighbors I never knew I had. We're already planning our next adventure!" - David, Local Resident
-                        </blockquote> -->
+                        <p>This event successfully brought together 15 wonderful individuals, creating an inclusive space where newcomers felt welcomed and established residents discovered fresh perspectives. The relaxed atmosphere encouraged authentic conversations, leading to several lasting friendships and even an informal hiking group that continues to meet monthly.</p>
 
                         <h3>Location & Trail Details</h3>
                         <p>The hike took place at the scenic <strong>Belgatos Park</strong> in Los Gatos, featuring well-maintained trails suitable for all fitness levels. The park's diverse ecosystem provided opportunities to observe local wildlife and enjoy panoramic views of the surrounding hills, especially beautiful during the autumn season with changing foliage.</p>
@@ -147,14 +127,6 @@
                                 <div class="stat-number">3.4</div>
                                 <div class="stat-label">Miles Hiked</div>
                             </div>
-                            <!-- <div class="stat-item">
-                                <div class="stat-number">15+</div>
-                                <div class="stat-label">New Friendships</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-number">100%</div>
-                                <div class="stat-label">Positive Feedback</div>
-                            </div> -->
                         </div>
 
                         <div class="event-details-box">
@@ -182,53 +154,11 @@
                                 </div>
                             </div>
                         </div>
-
-                        <!-- <div class="event-gallery">
-                            <h4>Memories from the Trail</h4>
-                            <div class="gallery-grid">
-                                <div class="gallery-item">
-                                    <div class="image-placeholder" style="height: 120px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; border-radius: 8px;">
-                                        <i class="fas fa-mountain" style="color: white;"></i>
-                                    </div>
-                                    <p>Trail Views</p>
-                                </div>
-                                <div class="gallery-item">
-                                    <div class="image-placeholder" style="height: 120px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; border-radius: 8px;">
-                                        <i class="fas fa-users" style="color: white;"></i>
-                                    </div>
-                                    <p>Group Connections</p>
-                                </div>
-                                <div class="gallery-item">
-                                    <div class="image-placeholder" style="height: 120px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; border-radius: 8px;">
-                                        <i class="fas fa-leaf" style="color: white;"></i>
-                                    </div>
-                                    <p>Autumn Nature</p>
-                                </div>
-                            </div>
-                        </div> -->
                     </div>
                 </div>
 
-                <!-- <div class="related-events">
-                    <h3>Related Events</h3>
-                    <div class="related-grid">
-                        <a href="mental-health-awareness.html" class="related-event">
-                            <i class="fas fa-brain"></i>
-                            <span>Mental Health Awareness Week</span>
-                        </a>
-                        <a href="summer-stem-camp.html" class="related-event">
-                            <i class="fas fa-robot"></i>
-                            <span>Summer STEM Camp 2024</span>
-                        </a>
-                        <a href="women-business-accelerator.html" class="related-event">
-                            <i class="fas fa-rocket"></i>
-                            <span>Women's Business Accelerator</span>
-                        </a>
-                    </div>
-                </div> -->
-
                 <div class="back-link">
-                    <a href="../index.html#past-events" class="btn btn-secondary">
+                    <a href="../events.html" class="btn btn-primary">
                         <i class="fas fa-arrow-left"></i> Back to Past Events
                     </a>
                 </div>
@@ -241,33 +171,29 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>EvoAFuture Private Foundation</h3>
-                    <p>A private operating foundation dedicated to advancing education and community well-being through STEM learning opportunities, women's entrepreneurship support, and public initiatives on mental health and wellness.</p>
+                    <h3>EvoAFuture Foundation</h3>
+                    <p>A 501(c)(3) private operating foundation.<br>EIN (Tax ID): 39-3820407</p>
                 </div>
-                
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
+                    <h4>Explore</h4>
                     <ul>
-                        <li><a href="../index.html#programs">Our Programs</a></li>
-                        <li><a href="../index.html#events">Upcoming Events</a></li>
-                        <li><a href="../index.html#contact">Contact Us</a></li>
-                        <li><a href="#">Donate</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../programs.html">Programs</a></li>
+                        <li><a href="../events.html">Events</a></li>
+                        <li><a href="../donate.html">Donate</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-section">
-                    <h4>Get Involved</h4>
+                    <h4>Contact</h4>
+                    <p>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117</p>
                     <ul>
-                        <li><a href="#">Volunteer</a></li>
-                        <li><a href="#">Partner with Us</a></li>
-                        <li><a href="#">Corporate Sponsorship</a></li>
-                        <li><a href="#">Newsletter</a></li>
+                        <li><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></li>
+                        <li><a href="https://www.youtube.com/@EvoAFuture" target="_blank" rel="noopener">YouTube</a></li>
                     </ul>
                 </div>
             </div>
-            
             <div class="footer-bottom">
-                <p>&copy; 2025 EvoAFuture Private Foundation. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>&copy; 2026 EvoAFuture Foundation. All rights reserved. | <a href="../privacy.html">Privacy Policy</a></p>
             </div>
         </div>
     </footer>
