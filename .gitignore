@@ -1,0 +1,5 @@
+.DS_Store
+
+# Full-size originals (some carry GPS data); commit the web copies instead
+img/20260802/*.JPEG
+*.HEIC

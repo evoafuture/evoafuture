@@ -2799,3 +2799,7 @@ figcaption,
 .event-info ul {
     list-style: none;
 }
+
+.event-cards {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}

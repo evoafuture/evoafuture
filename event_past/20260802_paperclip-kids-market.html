@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paperclip Kids Market - EvoAFuture Foundation</title>
+    <link rel="icon" type="image/png" href="../img/evo_logo_small.png">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Custom styles for this page to show full images */
+        .event-image {
+            margin-bottom: 20px !important;
+            height: auto !important;
+            padding: 0 !important;
+        }
+        
+        .event-image-carousel {
+            aspect-ratio: auto !important;
+            height: auto !important;
+            margin-bottom: 0 !important;
+        }
+        
+        .carousel-container {
+            height: auto !important;
+        }
+        
+        .carousel-slide {
+            height: auto !important;
+            display: flex !important;
+            align-items: center !important;
+        }
+        
+        .carousel-slide .event-featured-img {
+            object-fit: contain !important;
+            height: auto !important;
+            max-height: 500px;
+            width: 100%;
+            display: block !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        
+        .carousel-track {
+            display: flex !important;
+            align-items: stretch !important;
+        }
+
+        .carousel-slide .carousel-video {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: auto;
+        }
+
+        .video-thumbnail-link {
+            display: block;
+            position: relative;
+            width: 100%;
+            max-height: 500px;
+            aspect-ratio: 1840 / 1035;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .video-thumbnail-link img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .video-play-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.35);
+            color: #fff;
+            gap: 12px;
+            transition: background 0.2s;
+        }
+
+        .video-thumbnail-link:hover .video-play-overlay {
+            background: rgba(0, 0, 0, 0.55);
+        }
+
+        .video-play-overlay .play-icon {
+            width: 64px;
+            height: 64px;
+            background: #ff0000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+        }
+
+        .video-play-overlay span {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="../index.html" class="nav-logo">
+                    <img src="../img/evo_logo_small.png" alt="EvoAFuture Foundation logo" class="logo-img">
+                    <span class="logo-text">EvoAFuture</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../about.html" class="nav-link">About</a></li>
+                    <li><a href="../programs.html" class="nav-link">Programs</a></li>
+                    <li><a href="../events.html" class="nav-link" aria-current="page">Events</a></li>
+                    <li><a href="../donate.html" class="nav-link">Donate</a></li>
+                    <li><a href="../contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" role="button" tabindex="0" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Event Detail Section -->
+    <section class="event-detail" style="padding-top: 120px;">
+        <div class="container">
+            <div class="event-detail-content">
+                <div class="event-header">
+                    <span class="event-date-badge">August 2, 2026</span>
+                    <h1>Paperclip Kids Market</h1>
+                    <p class="event-subtitle">An annual swap market run by kids, for kids, where young entrepreneurs buy, sell and trade</p>
+                </div>
+
+                <div class="event-image-carousel">
+                    <div class="carousel-container">
+                        <div class="carousel-track">
+                            <div class="carousel-slide active">
+                                <div class="carousel-video">
+                                    <a href="https://www.youtube.com/watch?v=OK8OBM4WJNQ" target="_blank" rel="noopener" class="video-thumbnail-link">
+                                        <img src="https://img.youtube.com/vi/OK8OBM4WJNQ/hqdefault.jpg" alt="Video of the 2026 Paperclip Kids Market">
+                                        <div class="video-play-overlay">
+                                            <div class="play-icon"><i class="fas fa-play"></i></div>
+                                            <span>Watch on YouTube</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/group1.jpg" alt="Young vendors and families holding Paperclip Network banners" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/group2.jpg" alt="Group photo of participants seen from above" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/group3.jpg" alt="Children lined up with banners at the start of the market" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/team1.jpg" alt="The organizing team at the check-in booth" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/team2.jpg" alt="Organizers in front of the Paperclip Network booth" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/booths.jpg" alt="Market booths under the solar canopies" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/setup.jpg" alt="Children helping to set up balloons before the market" class="event-featured-img">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="../img/20260802/food.jpg" alt="Food being prepared at a stall" class="event-featured-img">
+                            </div>
+                        </div>
+                        <button class="carousel-btn prev" onclick="moveCarousel(-1)" aria-label="Previous photo">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-btn next" onclick="moveCarousel(1)" aria-label="Next photo">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="carousel-indicators">
+                        <span class="indicator active" onclick="currentSlide(1)"></span>
+                        <span class="indicator" onclick="currentSlide(2)"></span>
+                        <span class="indicator" onclick="currentSlide(3)"></span>
+                        <span class="indicator" onclick="currentSlide(4)"></span>
+                        <span class="indicator" onclick="currentSlide(5)"></span>
+                        <span class="indicator" onclick="currentSlide(6)"></span>
+                        <span class="indicator" onclick="currentSlide(7)"></span>
+                        <span class="indicator" onclick="currentSlide(8)"></span>
+                        <span class="indicator" onclick="currentSlide(9)"></span>
+                    </div>
+                </div>
+
+                <div class="event-details-grid">
+                    <div class="event-info">
+                        <h3>Event Overview</h3>
+                        <p>EvoAFuture Foundation sponsored and co-organized this year's kids swap market in partnership with <a href="https://paperclipnetwork.com" target="_blank" rel="noopener">The Paperclip Network</a>. More than 80 families joined us at West Valley College. Over 100 young entrepreneurs set up shop and spent the day running their own stalls.</p>
+                        <p>Kids were invited to sell secondhand toys, books and comics, school uniforms, handmade creations, 3D prints and services such as art and tutoring.</p>
+
+                        <h3>What Kids Practiced</h3>
+                        <ul>
+                            <li><strong>Demonstrating:</strong> showing visitors what they had to offer</li>
+                            <li><strong>Negotiating:</strong> agreeing on a fair price or trade</li>
+                            <li><strong>Selling:</strong> serving customers at their own stall</li>
+                        </ul>
+
+                        <h3>See It for Yourself</h3>
+                        <p><a href="https://www.youtube.com/watch?v=OK8OBM4WJNQ" target="_blank" rel="noopener">Watch the video from the day</a>, or visit <a href="https://paperclipnetwork.com" target="_blank" rel="noopener">paperclipnetwork.com</a> to learn more about the market. We hope you will join us next year!</p>
+                    </div>
+
+                    <div class="event-stats">
+                        <h3>Event Statistics</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">80+</div>
+                                <div class="stat-label">Families</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100+</div>
+                                <div class="stat-label">Young Entrepreneurs</div>
+                            </div>
+                        </div>
+
+                        <div class="event-details-box">
+                            <h4>Event Details</h4>
+                            <div class="details-list">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span><strong>Date:</strong> Sunday, August 2, 2026</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span><strong>Time:</strong> 10:00 AM - 2:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span><strong>Location:</strong> West Valley College, Parking Lot 4, Saratoga, CA 95070</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span><strong>In partnership with:</strong> <a href="https://paperclipnetwork.com" target="_blank" rel="noopener">The Paperclip Network</a></span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <span><strong>Cost:</strong> Free for shoppers; $50 per vendor</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="map-container" style="margin-top: 20px;">
+                            <iframe src="https://www.google.com/maps?q=West+Valley+College+Parking+Lot+4,+Saratoga,+CA+95070&amp;output=embed" title="Map of West Valley College" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="back-to-events">
+                    <a href="../events.html" class="btn btn-primary">
+                        <i class="fas fa-arrow-left"></i> Back to Past Events
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EvoAFuture Foundation</h3>
+                    <p>A 501(c)(3) private operating foundation.<br>EIN (Tax ID): 39-3820407</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../programs.html">Programs</a></li>
+                        <li><a href="../events.html">Events</a></li>
+                        <li><a href="../donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>4285 Payne Ave, Ste 9361<br>San Jose, CA 95117</p>
+                    <ul>
+                        <li><a href="mailto:zhen@evoafuture.org">zhen@evoafuture.org</a></li>
+                        <li><a href="https://www.youtube.com/@EvoAFuture" target="_blank" rel="noopener">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EvoAFuture Foundation. All rights reserved. | <a href="../privacy.html">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inline Carousel Script for this page
+        let currentSlideIndex = 0;
+        let slides, indicators, totalSlides;
+
+        function initializeCarousel() {
+            slides = document.querySelectorAll('.carousel-slide');
+            indicators = document.querySelectorAll('.indicator');
+            totalSlides = slides.length;
+            
+            if (slides.length > 0) {
+                showSlide(0);
+            }
+        }
+
+        function showSlide(n) {
+            if (!slides || slides.length === 0) return;
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+            
+            if (n >= totalSlides) currentSlideIndex = 0;
+            if (n < 0) currentSlideIndex = totalSlides - 1;
+            
+            const track = document.querySelector('.carousel-track');
+            if (track) {
+                track.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
+            }
+            
+            if (slides[currentSlideIndex]) slides[currentSlideIndex].classList.add('active');
+            if (indicators[currentSlideIndex]) indicators[currentSlideIndex].classList.add('active');
+        }
+
+        function moveCarousel(n) {
+            if (!slides || slides.length === 0) {
+                initializeCarousel();
+                return;
+            }
+            currentSlideIndex += n;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(n) {
+            if (!slides || slides.length === 0) {
+                initializeCarousel();
+                return;
+            }
+            currentSlideIndex = n - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        // Mobile Navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeCarousel();
+            
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            hamburger?.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
